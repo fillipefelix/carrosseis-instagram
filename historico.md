@@ -5,3 +5,4 @@
 | 2026-12-07 | manhã | Captação franquia (pasta 2026-12-07) | Jornada do Fillipe: 1 moto → rede LocAgora |
 | 2026-12-07 | noite | Klarna trocou atendimento humano por IA e voltou atrás (2023–2025) | "Uma empresa bilionária trocou o atendimento humano por IA… foi visão de futuro ou economia burra?" |
 | 2026-12-08 | manhã | Mitos e objeções da franquia: entender de moto, operar, risco, quanto ter | "Você tem medo do negócio ou do que nunca te explicaram direito?" |
+| 2026-12-08 | noite | Netflix cobrou pelo compartilhamento de senha após perder assinantes (2022–2024) | "Coragem de gestão ou falta de respeito com o cliente?" |
