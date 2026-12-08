@@ -8,6 +8,7 @@ Referência aprovada pelo Fillipe: carrossel "post de texto" no estilo do @frank
 - Cada slide: 2–3 parágrafos curtos contando a história + 1 frase-chave em NEGRITO (a "punchline")
 - Abaixo do texto, um visual com cantos arredondados ocupando a parte de baixo do slide:
   - preferencialmente uma FOTO da pasta fotos/ do repositório (fotos enviadas pelo Fillipe: dele, da LocAgora, das motos, de eventos);
+  - PEDIDO DO FILLIPE (08/12/2026): nos posts da LocAgora, prefira SEMPRE fotos de galpão e de motos da pasta fotos/ no lugar do card azul — "fica melhor". Use o card azul só quando não houver foto adequada na pasta (e, nesse caso, avise o Fillipe que faltam fotos de galpão/moto);
   - se não houver foto adequada, um card gráfico azul LocAgora (gradiente #050f2e→#0a1f5c→#1446d8) com tag, número/palavra grande e subtítulo
   - NÃO baixe fotos de notícias, de pessoas famosas ou de marcas da internet (direitos autorais/imagem). Para histórias de outros empresários, use o card gráfico.
 - Slide 1: gancho polêmico em texto + pergunta em negrito que divida opiniões
