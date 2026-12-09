@@ -6,3 +6,4 @@
 | 2026-12-07 | noite | Klarna trocou atendimento humano por IA e voltou atrás (2023–2025) | "Uma empresa bilionária trocou o atendimento humano por IA… foi visão de futuro ou economia burra?" |
 | 2026-12-08 | manhã | Mitos e objeções da franquia: entender de moto, operar, risco, quanto ter | "Você tem medo do negócio ou do que nunca te explicaram direito?" |
 | 2026-12-08 | noite | Netflix cobrou pelo compartilhamento de senha após perder assinantes (2022–2024) | "Coragem de gestão ou falta de respeito com o cliente?" |
+| 2026-12-09 | manhã | Por que o mercado de motos para entrega não para (hábito do delivery, moto como ferramenta, aluguel) | "Chova, faça sol ou o país entre em crise… Você vê isso como problema dos outros ou como negócio?" |
