@@ -12,5 +12,6 @@ Referência aprovada pelo Fillipe: carrossel "post de texto" no estilo do @frank
   - se não houver foto adequada, um card gráfico azul LocAgora (gradiente #050f2e→#0a1f5c→#1446d8) com tag, número/palavra grande e subtítulo
   - NÃO baixe fotos de notícias, de pessoas famosas ou de marcas da internet (direitos autorais/imagem). Para histórias de outros empresários, use o card gráfico.
 - Slide 1: gancho polêmico em texto + pergunta em negrito que divida opiniões
+- Fotos disponíveis (09/12/2026): fotos/locagora/ — galpões Santo André (dia/noite), Zona Sul SP, Belém com motos, Fillipe com entregadores.
 - Último slide: "Comenta “FRANQUIA” que meu time te chama no direct." em negrito + "Faro, Foco e Fome. É marcha. 🐺"
 - Não usar selo de verificado.
