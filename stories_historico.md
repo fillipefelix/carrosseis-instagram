@@ -13,3 +13,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como vender mais sem baixar o preço?
 - [frequente] Como você lida com quem desacredita de você?
 - [frequente] Por que você escolheu crescer por franquia?
+
+## 2026-12-09
+- [frequente] Por onde começar se eu não tenho experiência nenhuma?
+- [frequente] Como se manter motivado quando o resultado demora?
+- [frequente] Como convencer investidores a acreditar no seu negócio?
+- [frequente] Vale a pena vender tudo pra apostar no próprio negócio?
+- [frequente] Como separar o dinheiro da empresa do dinheiro pessoal?
+- [frequente] Como liderar gente mais experiente que você?
+- [frequente] O que fazer quando o negócio não dá certo?
+- [frequente] Como fazer um negócio pequeno crescer de verdade?
+- [frequente] Franquia é pra quem não tem coragem de empreender sozinho?
+- [frequente] Qual hábito todo empresário deveria ter?
