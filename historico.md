@@ -9,3 +9,4 @@
 | 2026-12-09 | manhã | Por que o mercado de motos para entrega não para (hábito do delivery, moto como ferramenta, aluguel) | "Chova, faça sol ou o país entre em crise… Você vê isso como problema dos outros ou como negócio?" |
 | 2026-12-09 | noite | Duolingo "AI-first": memorando de IA, backlash, apagou redes, CEO admitiu falta de contexto e cresceu 40% em DAU (2025) | "Uma empresa avisou que ia trocar gente por IA… Foi coragem ou frieza?" |
 | 2026-12-10 | manhã | Aluguel de motos para entregadores: moto é ferramenta, alugar é pensar como profissional → oportunidade de ser franqueado | "Alugar a ferramenta de trabalho é falta de grana ou é inteligência?" |
+| 2026-12-10 | noite | Business Insider corta 25% da equipe (4ª rodada em 2026) com tráfego caindo por IA nas buscas; lição: dono do cliente vs. terreno alugado | "A culpa é da IA ou de quem construiu a casa no terreno dos outros?" |
