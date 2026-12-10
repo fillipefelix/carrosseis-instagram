@@ -25,3 +25,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como fazer um negócio pequeno crescer de verdade?
 - [frequente] Franquia é pra quem não tem coragem de empreender sozinho?
 - [frequente] Qual hábito todo empresário deveria ter?
+
+## 2026-12-10
+- [comentário] E quanto precisa pra começar?
+- [frequente] Como definir o preço do meu produto?
+- [frequente] Vale a pena pegar empréstimo pra crescer?
+- [frequente] O que fazer quando o concorrente copia você?
+- [frequente] Como montar um time que veste a camisa?
+- [frequente] Faculdade é necessária pra empreender?
+- [frequente] Como equilibrar família e empresa?
+- [frequente] Como tomar decisões difíceis mais rápido?
+- [frequente] Como lidar com funcionário que não entrega?
+- [frequente] Como sair do operacional e pensar como dono?
