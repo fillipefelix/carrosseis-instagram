@@ -37,3 +37,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como tomar decisões difíceis mais rápido?
 - [frequente] Como lidar com funcionário que não entrega?
 - [frequente] Como sair do operacional e pensar como dono?
+
+## 2026-12-11
+- [frequente] O que você faria diferente se começasse hoje?
+- [frequente] Como saber a hora de insistir ou desistir?
+- [frequente] Reinvestir o lucro ou tirar pró-labore?
+- [frequente] Como dar feedback duro sem perder a pessoa?
+- [frequente] Como montar um processo de vendas que funcione?
+- [frequente] Como lidar com a solidão de ser dono?
+- [frequente] Como organizar a rotina sendo dono?
+- [frequente] Como crescer sem perder a cultura?
+- [frequente] Networking funciona mesmo?
+- [frequente] Vale a pena empreender depois dos 40?
