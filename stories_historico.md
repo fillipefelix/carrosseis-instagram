@@ -49,3 +49,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como crescer sem perder a cultura?
 - [frequente] Networking funciona mesmo?
 - [frequente] Vale a pena empreender depois dos 40?
+
+## 2026-12-12
+- [frequente] Quanto tempo leva pra um negócio dar certo?
+- [frequente] Começar pequeno ou já começar grande?
+- [frequente] Como ter disciplina quando ninguém está te cobrando?
+- [frequente] Como escolher o primeiro funcionário?
+- [frequente] Como delegar sem perder o controle?
+- [frequente] Como negociar com fornecedor sendo pequeno?
+- [frequente] Como saber se é hora de expandir?
+- [frequente] O que um bom franqueado tem em comum?
+- [frequente] Como lidar com o cansaço de empreender?
+- [frequente] O que separa quem cresce de quem fica parado?
