@@ -61,3 +61,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] O que um bom franqueado tem em comum?
 - [frequente] Como lidar com o cansaço de empreender?
 - [frequente] O que separa quem cresce de quem fica parado?
+
+## 2026-12-13
+- [frequente] Como saber se estou pronto pra empreender?
+- [frequente] Como recuperar um mês ruim de vendas?
+- [frequente] Como planejar o próximo ano da empresa?
+- [frequente] Tenho muitas ideias ao mesmo tempo. Como manter o foco?
+- [frequente] Como aprender a vender sendo tímido?
+- [frequente] Talento ou disciplina: o que pesa mais?
+- [frequente] O que fazer nos primeiros 90 dias de um negócio?
+- [frequente] Como ganhar autoridade no seu mercado?
+- [frequente] Franquia ou começar um negócio do zero?
+- [frequente] Como lidar com a inveja de quem está perto?
