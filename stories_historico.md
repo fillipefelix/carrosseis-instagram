@@ -73,3 +73,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como ganhar autoridade no seu mercado?
 - [frequente] Franquia ou começar um negócio do zero?
 - [frequente] Como lidar com a inveja de quem está perto?
+
+## 2026-12-14
+- [frequente] Fim de ano: descansar ou acelerar?
+- [frequente] Como manter o caixa saudável?
+- [frequente] Como lidar com cliente difícil?
+- [frequente] Como transformar um "não" em venda?
+- [frequente] Vale a pena investir em marketing logo no começo?
+- [frequente] Como saber em quem confiar nos negócios?
+- [frequente] Como cobrar resultado do time sem virar chefe chato?
+- [frequente] Cidade pequena tem espaço pra negócio grande?
+- [frequente] Como lidar com a pressão de ter muita gente dependendo de você?
+- [frequente] Quebrei uma vez. Como recomeçar?
