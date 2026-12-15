@@ -85,3 +85,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Cidade pequena tem espaço pra negócio grande?
 - [frequente] Como lidar com a pressão de ter muita gente dependendo de você?
 - [frequente] Quebrei uma vez. Como recomeçar?
+
+## 2026-12-15
+- [frequente] Como conquistar os primeiros clientes?
+- [frequente] Como parar de procrastinar?
+- [frequente] Como saber se meu negócio dá lucro de verdade?
+- [frequente] Investidor ou crescer com dinheiro próprio?
+- [frequente] Por que o cliente pede orçamento e some?
+- [frequente] A inteligência artificial vai acabar com o meu negócio?
+- [frequente] Como formar líderes dentro da empresa?
+- [frequente] Tomei uma decisão errada que custou caro. E agora?
+- [frequente] O que avaliar antes de entrar numa franquia?
+- [frequente] Como começar um negócio trabalhando o dia todo?
