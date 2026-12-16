@@ -97,3 +97,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Tomei uma decisão errada que custou caro. E agora?
 - [frequente] O que avaliar antes de entrar numa franquia?
 - [frequente] Como começar um negócio trabalhando o dia todo?
+
+## 2026-12-16
+- [frequente] Vale a pena entrar num mercado cheio de concorrente?
+- [frequente] Meta grande ou meta realista?
+- [frequente] Contratar amigo ou parente dá certo?
+- [frequente] Como vender quando a economia está ruim?
+- [frequente] Preciso ser apaixonado pelo que eu vendo?
+- [frequente] Como saber a hora de demitir alguém?
+- [frequente] Quais números o dono tem que olhar todo dia?
+- [frequente] Como fazer reunião que não seja perda de tempo?
+- [frequente] Preciso de um plano de negócio pronto pra começar?
+- [frequente] Sucesso é sorte?
