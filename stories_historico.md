@@ -109,3 +109,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como fazer reunião que não seja perda de tempo?
 - [frequente] Preciso de um plano de negócio pronto pra começar?
 - [frequente] Sucesso é sorte?
+
+## 2026-12-17
+- [frequente] Minha família não apoia eu empreender. O que eu faço?
+- [frequente] Sou muito novo. Vão me levar a sério?
+- [frequente] Lançar logo ou esperar ficar perfeito?
+- [frequente] Atender todo mundo ou escolher um nicho?
+- [frequente] Por que você apostou em motos?
+- [frequente] Preciso aparecer nas redes sociais pra vender?
+- [frequente] Como fazer o cliente comprar de novo?
+- [frequente] Como não perder os melhores do time?
+- [frequente] Como manter o padrão com várias unidades?
+- [frequente] Empreendedor nasce pronto ou se forma?
