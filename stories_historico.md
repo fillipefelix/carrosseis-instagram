@@ -121,3 +121,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como não perder os melhores do time?
 - [frequente] Como manter o padrão com várias unidades?
 - [frequente] Empreendedor nasce pronto ou se forma?
+
+## 2026-12-18
+- [frequente] Quando é a hora de contratar um gerente?
+- [frequente] Como lidar com críticas nas redes sociais?
+- [frequente] Como transformar seguidor em cliente?
+- [frequente] Vale a pena ter mais de um negócio ao mesmo tempo?
+- [frequente] O que você olha antes de aprovar um franqueado?
+- [frequente] Como lidar com o medo de dar um passo grande?
+- [frequente] Como lidar com cliente que não paga?
+- [frequente] Como construir uma marca forte com pouco dinheiro?
+- [frequente] Como saber se estou trabalhando muito e produzindo pouco?
+- [frequente] Qual o seu objetivo para 2027?
