@@ -133,3 +133,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como construir uma marca forte com pouco dinheiro?
 - [frequente] Como saber se estou trabalhando muito e produzindo pouco?
 - [frequente] Qual o seu objetivo para 2027?
+
+## 2026-12-19
+- [comentário] Quanto custa um avião desse?
+- [frequente] Como ter coragem de cobrar o que o meu trabalho vale?
+- [frequente] Como escolher um bom ponto para o meu negócio?
+- [frequente] Meu sócio não trabalha igual a mim. O que eu faço?
+- [frequente] Como reconhecer uma boa oportunidade?
+- [frequente] Por que tantas empresas quebram nos primeiros anos?
+- [frequente] Como definir metas para o meu time?
+- [frequente] Ganhar dinheiro é errado?
+- [frequente] Quantas horas por dia você trabalha?
+- [frequente] Que conselho você dá pra quem quer começar 2027 do zero?
