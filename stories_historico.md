@@ -145,3 +145,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Ganhar dinheiro é errado?
 - [frequente] Quantas horas por dia você trabalha?
 - [frequente] Que conselho você dá pra quem quer começar 2027 do zero?
+
+## 2026-12-20
+- [frequente] Domingo é dia de descansar ou de trabalhar?
+- [frequente] O faturamento cresce, mas o dinheiro some. Por quê?
+- [frequente] Como dizer não para oportunidades?
+- [frequente] Estou com pressa de crescer. Isso é ruim?
+- [frequente] Como treinar um vendedor novo?
+- [frequente] Como não me comparar com os outros nas redes sociais?
+- [frequente] Por que alugar moto e não vender?
+- [frequente] Como continuar humilde depois de crescer?
+- [frequente] Qual erro mais te ensinou?
+- [frequente] O que fazer hoje para 2027 ser diferente?
