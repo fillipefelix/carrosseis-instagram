@@ -157,3 +157,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como continuar humilde depois de crescer?
 - [frequente] Qual erro mais te ensinou?
 - [frequente] O que fazer hoje para 2027 ser diferente?
+
+## 2026-12-21
+- [frequente] O que você aprendeu em 2026?
+- [frequente] Qual a diferença entre chefe e líder?
+- [frequente] Como criar um diferencial num mercado comum?
+- [frequente] Como fazer o cliente indicar o meu negócio?
+- [frequente] Vale a pena dar desconto no fim de ano?
+- [frequente] Como lidar com funcionário que fala mal da empresa?
+- [frequente] Como pedir ajuda sem parecer fraco?
+- [frequente] Como fazer parceria com outras empresas?
+- [frequente] Meu negócio pode virar franquia?
+- [frequente] Por que alguns franqueados crescem mais que outros?
