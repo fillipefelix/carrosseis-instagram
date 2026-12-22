@@ -169,3 +169,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como fazer parceria com outras empresas?
 - [frequente] Meu negócio pode virar franquia?
 - [frequente] Por que alguns franqueados crescem mais que outros?
+
+## 2026-12-22
+- [frequente] Como vender mais na semana do Natal?
+- [frequente] O que fazer com o primeiro lucro?
+- [frequente] Faturar muito ou ter margem?
+- [frequente] Como saber se o problema é o produto ou a venda?
+- [frequente] Meu investidor quer dar palpite em tudo. E agora?
+- [frequente] Como você escolhe as cidades para expandir?
+- [frequente] Qual foi o momento mais difícil da sua trajetória?
+- [frequente] Como continuar aprendendo sendo dono?
+- [frequente] Como levar um negócio para outro país?
+- [frequente] Funcionário errou e custou caro. O que eu faço?
