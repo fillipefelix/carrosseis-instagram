@@ -181,3 +181,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como continuar aprendendo sendo dono?
 - [frequente] Como levar um negócio para outro país?
 - [frequente] Funcionário errou e custou caro. O que eu faço?
+
+## 2026-12-23
+- [comentário] Fillipe, eu quero entrar nesse negócio.
+- [frequente] Véspera de Natal: dá pra desligar da empresa?
+- [frequente] Como fazer um balanço honesto do meu ano?
+- [frequente] Não bati a meta do ano. E agora?
+- [frequente] O que é mentalidade de dono, na prática?
+- [frequente] Como se preparar para janeiro, que costuma ser mais fraco?
+- [frequente] Como lidar com cliente que só olha preço?
+- [frequente] Como parar de culpar a crise pelo meu resultado?
+- [frequente] Vale a pena dar bônus de fim de ano pro time?
+- [frequente] Se pudesse dar um conselho de presente, qual seria?
