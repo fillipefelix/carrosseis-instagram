@@ -193,3 +193,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como parar de culpar a crise pelo meu resultado?
 - [frequente] Vale a pena dar bônus de fim de ano pro time?
 - [frequente] Se pudesse dar um conselho de presente, qual seria?
+
+## 2026-12-24
+- [frequente] Qual o melhor presente que empreender te deu?
+- [frequente] O que é ter faro pra negócio?
+- [frequente] Como escolher um mentor?
+- [frequente] Empreender é pra todo mundo?
+- [frequente] O que fazer quando ninguém compra?
+- [frequente] Como reajustar o preço sem perder cliente antigo?
+- [frequente] Meu sócio quer sair. E agora?
+- [frequente] Como pensar no longo prazo sem esquecer o caixa de hoje?
+- [frequente] Como reconhecer quem se destaca no time?
+- [frequente] Que pergunta todo empreendedor deveria se fazer hoje?
