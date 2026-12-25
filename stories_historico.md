@@ -205,3 +205,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como pensar no longo prazo sem esquecer o caixa de hoje?
 - [frequente] Como reconhecer quem se destaca no time?
 - [frequente] Que pergunta todo empreendedor deveria se fazer hoje?
+
+## 2026-12-25
+- [frequente] Hoje é Natal. Dono de negócio tem folga?
+- [frequente] Dá pra transformar um hobby em negócio?
+- [frequente] Apareceram duas oportunidades boas. Como escolher?
+- [frequente] Inovar ou copiar o que já funciona?
+- [frequente] Minha empresa precisa de reserva de emergência?
+- [frequente] Como apresentar meu negócio em um minuto?
+- [frequente] Como manter o time engajado no fim de ano?
+- [frequente] O que fazer na última semana do ano?
+- [frequente] Pra ter uma franquia de motos, preciso entender de moto?
+- [frequente] Como fazer a meta de ano-novo virar resultado?
