@@ -217,3 +217,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] O que fazer na última semana do ano?
 - [frequente] Pra ter uma franquia de motos, preciso entender de moto?
 - [frequente] Como fazer a meta de ano-novo virar resultado?
+
+## 2026-12-26
+- [comentário] Arruma um emprego pra mim aí?
+- [frequente] Errar rápido é bom mesmo?
+- [frequente] Como saber se o meu preço está barato demais?
+- [frequente] O que significa "É marcha"?
+- [frequente] Como construir uma boa reputação no mercado?
+- [frequente] Rotina de manhã faz diferença?
+- [frequente] Como lidar com quem promete e não cumpre?
+- [frequente] Vale a pena trabalhar de graça no começo pra aprender?
+- [frequente] Como fazer o meu time vender mais?
+- [frequente] Como saber se o problema sou eu?
