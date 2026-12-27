@@ -229,3 +229,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Vale a pena trabalhar de graça no começo pra aprender?
 - [frequente] Como fazer o meu time vender mais?
 - [frequente] Como saber se o problema sou eu?
+
+## 2026-12-27
+- [comentário] Vamos organizar um evento presencial em Cuiabá?
+- [frequente] Como sair da zona de conforto?
+- [frequente] Me arrependo de não ter começado antes. E agora?
+- [frequente] Terceirizar ou fazer tudo dentro de casa?
+- [frequente] Como recuperar um cliente que foi embora?
+- [frequente] Como saber se estou no negócio certo?
+- [frequente] O que um franqueado faz no dia a dia?
+- [frequente] Como escrever uma proposta comercial que fecha?
+- [frequente] Prazo apertado: como entregar sem perder qualidade?
+- [frequente] Quem vem primeiro: o cliente ou o funcionário?
