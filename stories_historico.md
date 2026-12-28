@@ -241,3 +241,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como escrever uma proposta comercial que fecha?
 - [frequente] Prazo apertado: como entregar sem perder qualidade?
 - [frequente] Quem vem primeiro: o cliente ou o funcionário?
+
+## 2026-12-28
+- [frequente] O que significa "Faro, Foco e Fome"?
+- [frequente] Franquia é renda passiva?
+- [frequente] Como manter a fome depois que o dinheiro chega?
+- [frequente] Ouvir a opinião de todo mundo ou seguir meu instinto?
+- [frequente] Como cortar custos sem travar o crescimento?
+- [frequente] O mercado mudou de repente. O que eu faço?
+- [frequente] O investidor disse não. E agora?
+- [frequente] Como criar uma cultura de responsabilidade no time?
+- [frequente] Como descobrir o que o cliente quer de verdade?
+- [frequente] Como escolher o nome do meu negócio?
