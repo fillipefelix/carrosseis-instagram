@@ -253,3 +253,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como criar uma cultura de responsabilidade no time?
 - [frequente] Como descobrir o que o cliente quer de verdade?
 - [frequente] Como escolher o nome do meu negócio?
+
+## 2026-12-29
+- [frequente] Vale a pena mudar de cidade pra empreender?
+- [frequente] Como saber se o meu negócio é escalável?
+- [frequente] Como fazer o cliente confiar numa marca nova?
+- [frequente] Tenho vergonha de vender pra conhecidos. E agora?
+- [frequente] Como vender pela primeira vez pra uma empresa grande?
+- [frequente] Como cuidar da saúde sem parar a empresa?
+- [frequente] O que fazer quando o time não acredita na meta?
+- [frequente] Quem é o cliente que aluga moto?
+- [frequente] Produto ou atendimento: o que pesa mais?
+- [frequente] Vale a pena investir em tecnologia num negócio pequeno?
