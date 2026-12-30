@@ -265,3 +265,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Quem é o cliente que aluga moto?
 - [frequente] Produto ou atendimento: o que pesa mais?
 - [frequente] Vale a pena investir em tecnologia num negócio pequeno?
+
+## 2026-12-30
+- [frequente] Qual a diferença entre gastar e investir?
+- [frequente] Como competir com empresa grande sendo pequeno?
+- [frequente] Escritório ou trabalhar de casa no começo?
+- [frequente] Qual livro todo empreendedor deveria ler?
+- [frequente] Como lidar com o medo de perder o que já conquistei?
+- [frequente] Como ter uma ideia de negócio?
+- [frequente] O que você sentiu quando vendeu tudo pra comprar 20 motos?
+- [frequente] Como manter o investidor do meu lado?
+- [frequente] Como dá pra cuidar de 20 mil motos?
+- [frequente] O que eu preciso cortar antes de 2027?
