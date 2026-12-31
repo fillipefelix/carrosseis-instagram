@@ -277,3 +277,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como manter o investidor do meu lado?
 - [frequente] Como dá pra cuidar de 20 mil motos?
 - [frequente] O que eu preciso cortar antes de 2027?
+
+## 2026-12-31
+- [frequente] Hoje é 31 de dezembro. O que um dono faz no último dia do ano?
+- [frequente] Como sair das dívidas da empresa?
+- [frequente] Como lidar com a rejeição?
+- [frequente] Como usar o WhatsApp pra vender mais?
+- [frequente] Como me cercar de gente melhor do que eu?
+- [frequente] O que a franqueadora entrega pro franqueado?
+- [frequente] Preciso formalizar a empresa antes de vender?
+- [frequente] Começo muita coisa e não termino. Como mudar?
+- [frequente] Por que a maioria desiste das metas em janeiro?
+- [frequente] Como falar em público sem travar?
