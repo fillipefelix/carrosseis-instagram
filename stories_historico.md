@@ -289,3 +289,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Começo muita coisa e não termino. Como mudar?
 - [frequente] Por que a maioria desiste das metas em janeiro?
 - [frequente] Como falar em público sem travar?
+
+## 2027-01-01
+- [frequente] Hoje é 1º de janeiro. Qual o primeiro passo do ano?
+- [frequente] Como definir prioridades quando tudo parece urgente?
+- [frequente] Como vender sem parecer insistente?
+- [frequente] Como medir se o meu marketing está funcionando?
+- [frequente] Como vender um produto que ninguém conhece?
+- [frequente] Por que a maioria dos negócios não passa de uma unidade?
+- [frequente] Como saber se alguém do time está pronto pra ser promovido?
+- [frequente] Como criar processos quando a empresa é só eu?
+- [frequente] Dá pra ter uma franquia e continuar no emprego?
+- [frequente] Como aprender com o erro dos outros?
