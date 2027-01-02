@@ -301,3 +301,15 @@ Não repetir perguntas desta lista. Origem: comentário | direct | frequente.
 - [frequente] Como criar processos quando a empresa é só eu?
 - [frequente] Dá pra ter uma franquia e continuar no emprego?
 - [frequente] Como aprender com o erro dos outros?
+
+## 2027-01-02
+- [frequente] Hoje é 2 de janeiro. Como voltar ao ritmo depois das festas?
+- [frequente] Qual a diferença entre risco calculado e aposta?
+- [frequente] Vale a pena abrir um negócio no mesmo ramo do meu emprego?
+- [frequente] Vale a pena dar participação pro funcionário?
+- [frequente] Como escolher um bom contador?
+- [frequente] Tenho dívida pessoal. Posso empreender?
+- [frequente] Dono tem que vender ou só gerenciar?
+- [frequente] Como transformar reclamação de cliente em melhoria?
+- [frequente] Como saber se o meu time está produzindo?
+- [frequente] Como negociar o aluguel do ponto comercial?
